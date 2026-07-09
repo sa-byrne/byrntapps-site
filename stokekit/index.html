@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StokeKit - Ship a paid Expo app this weekend</title>
+  <meta name="description" content="StokeKit is a production Expo + TypeScript starter kit with the paywall, IAP, biometric lock, SQLite, and store plumbing already built, tested, and TestFlight-verified.">
+  <meta property="og:title" content="StokeKit - Ship a paid Expo app this weekend">
+  <meta property="og:description" content="The Expo starter kit with the monetization, security, and store plumbing already built. Extracted from shipped App Store apps. Get stoked.">
+  <style>
+    :root {
+      --bg: #141416; --surface: #1f1f23; --raised: #2b2b30; --border: #333338;
+      --accent: #2BB6F2; --accent-soft: rgba(43,182,242,.1);
+      --success: #34d399; --text: #f5f5f7; --muted: #a8a8b0; --subtle: #7c7c86;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: var(--bg); color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 56px 24px; }
+    .crumb { font-size: 13px; margin-bottom: 40px; }
+    .crumb a { color: var(--subtle); text-decoration: none; }
+    .crumb a:hover { color: var(--muted); }
+
+    .hero { text-align: center; margin-bottom: 56px; }
+    .hero .mark { font-size: 64px; }
+    h1 { font-size: 44px; font-weight: 800; letter-spacing: -1.5px; margin-top: 10px; }
+    .hero .sub { color: var(--muted); font-size: 19px; margin: 14px auto 0; max-width: 560px; }
+    .proof { color: var(--success); font-size: 14px; font-weight: 600; margin-top: 14px; }
+
+    .cta {
+      display: inline-block; margin-top: 28px; background: var(--accent); color: var(--bg);
+      font-size: 17px; font-weight: 800; text-decoration: none;
+      padding: 16px 36px; border-radius: 14px;
+    }
+    .cta:hover { filter: brightness(1.1); }
+    .cta small { display: block; font-size: 11px; font-weight: 600; opacity: .75; }
+    .price-note { color: var(--subtle); font-size: 13px; margin-top: 12px; }
+    .price-note s { color: var(--subtle); }
+
+    h2 { font-size: 24px; font-weight: 800; letter-spacing: -.5px; margin: 56px 0 20px; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    @media (max-width: 640px) { .grid { grid-template-columns: 1fr; } }
+    .feat {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 14px; padding: 18px;
+    }
+    .feat .e { font-size: 22px; }
+    .feat h3 { font-size: 15px; font-weight: 700; margin-top: 6px; }
+    .feat p { color: var(--muted); font-size: 13.5px; margin-top: 4px; }
+
+    .steps { counter-reset: step; display: grid; gap: 10px; }
+    .step {
+      counter-increment: step; display: flex; gap: 14px; align-items: baseline;
+      background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 18px;
+    }
+    .step::before {
+      content: counter(step); font-weight: 800; color: var(--accent);
+      background: var(--accent-soft); border-radius: 8px; padding: 2px 10px; font-size: 14px;
+    }
+    .step code { background: var(--raised); padding: 2px 8px; border-radius: 6px; font-size: 13px; }
+
+    .faq details {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 12px; padding: 14px 18px; margin-bottom: 10px;
+    }
+    .faq summary { font-weight: 700; font-size: 15px; cursor: pointer; }
+    .faq p { color: var(--muted); font-size: 14px; margin-top: 8px; }
+
+    .bottom { text-align: center; margin-top: 64px; }
+    footer { text-align: center; color: var(--subtle); font-size: 13px; margin-top: 56px; }
+    footer a { color: var(--subtle); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="crumb"><a href="/">🔥 Byrnt Apps</a> / StokeKit</nav>
+
+    <section class="hero">
+      <div class="mark">🧰</div>
+      <h1>StokeKit</h1>
+      <p class="sub">Ship a <strong>paid</strong> iOS/Android app this weekend. An Expo + TypeScript starter with the monetization, security, and store plumbing already built. Get stoked.</p>
+      <p class="proof">✓ TestFlight-verified: clone → rename → store-ready build, end to end</p>
+      <!-- TODO: replace href with your Lemon Squeezy product URL -->
+      <a class="cta" href="#">Get StokeKit<small>instant access</small></a>
+      <p class="price-note"><s>$79</s> $49 launch price &middot; one-time &middot; unlimited apps &middot; 14-day refund</p>
+    </section>
+
+    <h2>Tutorials stop where the hard parts start</h2>
+    <p style="color: var(--muted);">Taking money. Passing App Review. Not getting locked out by your own Face ID screen. StokeKit is the shared stack extracted from shipped App Store apps, so those parts are already done, tested, and documented.</p>
+
+    <h2>What's in the box</h2>
+    <div class="grid">
+      <div class="feat"><span class="e">💰</span><h3>Working paywall + IAP</h3><p>RevenueCat wired end to end, with a local fallback so the full purchase/restore flow runs before you have keys. Go live by pasting two env vars.</p></div>
+      <div class="feat"><span class="e">🔒</span><h3>Biometric app lock</h3><p>Face ID / fingerprint, with the two bugs everyone ships already fixed: the re-lock loop and missing lock-on-launch.</p></div>
+      <div class="feat"><span class="e">🗄️</span><h3>SQLite, local-first</h3><p>Versioned migrations and a settings store. No backend, no accounts, "no data collected" on the App Privacy form.</p></div>
+      <div class="feat"><span class="e">🔔</span><h3>Notifications done right</h3><p>Permission flow, Android channels, and scheduling capped under the iOS 64-pending limit.</p></div>
+      <div class="feat"><span class="e">🎨</span><h3>Themable UI kit</h3><p>Screens, cards, forms, chips, empty states. Change one accent hex and the whole app re-colors.</p></div>
+      <div class="feat"><span class="e">🚀</span><h3>Store plumbing</h3><p>EAS build profiles, OTA updates, CI, review prompts, Sentry (off until you add a DSN), and a shipping playbook with the gotchas that cost real hours.</p></div>
+    </div>
+
+    <h2>Zero to yours in three commands</h2>
+    <div class="steps">
+      <div class="step"><span><code>yarn install</code></span></div>
+      <div class="step"><span><code>yarn kit:rename "My App" com.mycompany.myapp</code></span></div>
+      <div class="step"><span><code>yarn start</code> &nbsp;then edit one config file: name, accent, price, benefits</span></div>
+    </div>
+
+    <h2>Questions</h2>
+    <div class="faq">
+      <details><summary>Do I need a backend?</summary><p>No, by design. Everything is on-device SQLite. Add your own API later only if your app needs one.</p></details>
+      <details><summary>Subscriptions or one-time purchases?</summary><p>Either. The product type lives in App Store Connect / RevenueCat; the kit's paywall and entitlement logic don't change.</p></details>
+      <details><summary>What stack, exactly?</summary><p>Expo SDK 55, React Native 0.83, React 19, TypeScript strict, jest-expo with all native mocks configured. Versions pinned and known-good together.</p></details>
+      <details><summary>What's the license?</summary><p>Build and sell unlimited apps, no attribution, no royalties. Don't resell or redistribute the kit itself.</p></details>
+      <details><summary>Who's behind it?</summary><p>Byrnt Apps, a solo NZ developer shipping real apps on this exact stack. The kit is the tooling those apps run on, kept alive because it has to be.</p></details>
+    </div>
+
+    <div class="bottom">
+      <!-- TODO: replace href with your Lemon Squeezy product URL -->
+      <a class="cta" href="#">Get StokeKit &middot; $49<small>launch price, goes to $79</small></a>
+    </div>
+
+    <footer>&copy; 2026 <a href="/">Byrnt Apps</a> &middot; StokeKit is a Byrnt Apps product</footer>
+  </div>
+</body>
+</html>

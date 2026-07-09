@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Byrnt Apps</title>
+  <meta name="description" content="Byrnt Apps builds small, sharp, local-first mobile apps - and StokeKit, the Expo starter kit they all share.">
+  <style>
+    :root {
+      --bg: #141416; --surface: #1f1f23; --border: #333338;
+      --accent: #2BB6F2; --flame: #ef4444;
+      --text: #f5f5f7; --muted: #a8a8b0; --subtle: #7c7c86;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: var(--bg); color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 64px 24px; }
+    header { text-align: center; margin-bottom: 56px; }
+    .mark { font-size: 56px; }
+    h1 { font-size: 40px; font-weight: 800; letter-spacing: -1px; margin-top: 8px; }
+    .tag { color: var(--muted); font-size: 17px; margin-top: 8px; }
+    .cards { display: grid; gap: 16px; }
+    .card {
+      display: flex; align-items: center; gap: 18px;
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 16px; padding: 22px; text-decoration: none; color: inherit;
+      transition: border-color .15s ease;
+    }
+    .card:hover { border-color: var(--accent); }
+    .card .emoji { font-size: 36px; }
+    .card h2 { font-size: 18px; font-weight: 700; }
+    .card p { color: var(--muted); font-size: 14px; margin-top: 2px; }
+    .pill {
+      margin-left: auto; flex-shrink: 0; font-size: 11px; font-weight: 700;
+      letter-spacing: .5px; padding: 4px 10px; border-radius: 999px;
+      background: rgba(43,182,242,.12); color: var(--accent);
+    }
+    .pill.soon { background: rgba(168,168,176,.12); color: var(--subtle); }
+    footer { text-align: center; color: var(--subtle); font-size: 13px; margin-top: 64px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="mark">🔥</div>
+      <h1>Byrnt Apps</h1>
+      <p class="tag">Small, sharp, local-first mobile apps. Made in New Zealand.</p>
+    </header>
+
+    <div class="cards">
+      <a class="card" href="/stokekit/">
+        <span class="emoji">🧰</span>
+        <span>
+          <h2>StokeKit</h2>
+          <p>The Expo starter kit our apps are built on. Ship a paid app this weekend.</p>
+        </span>
+        <span class="pill">FOR DEVELOPERS</span>
+      </a>
+
+      <div class="card">
+        <span class="emoji">🔥</span>
+        <span>
+          <h2>DebtBurn</h2>
+          <p>Burn your debt down. Snowball or avalanche, on your phone, no account.</p>
+        </span>
+        <span class="pill soon">TESTFLIGHT</span>
+      </div>
+
+      <div class="card">
+        <span class="emoji">⚓</span>
+        <span>
+          <h2>Boat Bro</h2>
+          <p>The offline-first boating companion. Tides, checklists, go/no-go.</p>
+        </span>
+        <span class="pill soon">IN THE WORKS</span>
+      </div>
+
+      <div class="card">
+        <span class="emoji">🏏</span>
+        <span>
+          <h2>Cricket: First Cap</h2>
+          <p>A career RPG where you live one cricketer's story, ball by ball.</p>
+        </span>
+        <span class="pill soon">IN THE WORKS</span>
+      </div>
+    </div>
+
+    <footer>
+      &copy; 2026 Byrnt Apps &middot; <a href="/stokekit/" style="color: var(--subtle);">StokeKit</a>
+    </footer>
+  </div>
+</body>
+</html>
